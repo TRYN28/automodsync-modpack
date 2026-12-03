@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "packId": "automodsync-example",
+  "packName": "AutoModSync Example Modpack",
+  "packVersion": "1.0.0",
+  "description": "Repositorio central de ejemplo para distribución de mods mediante GitHub Releases.",
+  "minecraftVersion": "1.21.1",
+  "loader": "fabric",
+  "loaderVersion": ">=0.16.0",
+  "minimumAutoModSyncVersion": "1.0.0",
+  "files": [],
+  "dependencies": [],
+  "compatibility": {
+    "client": "1.21.1",
+    "server": "1.21.1"
+  },
+  "signatures": {}
+}
